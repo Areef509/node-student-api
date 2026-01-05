@@ -1,7 +1,7 @@
 const express = require("express");
 const app = express();
 
-// ✅ IMPORTANT: Use Render's PORT
+// ✅ Use PORT provided by hosting platform (Render)
 const PORT = process.env.PORT || 2900;
 
 // 🔹 Student data (hard-coded)
